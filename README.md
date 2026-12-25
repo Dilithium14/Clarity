@@ -5,29 +5,9 @@
 
 Clarity Renderer (or just Clarity) is a real-time path tracer built with C++, Vulkan, and Slang, tested against a native reference path tracer. Clarity is geared towards interior scenes, and hosts a variety of material features. Clarity supports IOR and Abbe values for glass, as well as thin wall support. Abbe values alongside IOR means real-time dispersion, a standout feature of Clarity that I'm proud of. Mirrors add almost no noise or ghosting of their own, thanks to the predictable and simple math behind bouncing rays off perfectly smooth surfaces. Glass casts caustics, but the clarity (pun intended) of the caustics is being worked on. The more standard features include all the usual stuff (albedo, metallic, roughness, normal maps, emissive maps), but also clear coat, sheen, glass tint, and cutout/partial transparency. The reference path tracer is included here, and was tested against Mitsuba 3. The reference path tracer's accuracy carries over to the real-time path tracer, with only small, measured differences, as it was tested against the reference path tracer extensively. Currently it has not been tested on an AMD or Intel GPU. It uses standard Vulkan throughout, so AMD and Intel should work. If you have an AMD or Intel GPU and are willing, please open an issue if you find anything (more details in the contributing section). I have been working on this project for months, and it's my pleasure to release it under the MIT license to the world for whatever they want to use it for. For a more in-depth view of the features of Clarity, as well as where it's headed, scroll down.
 
-## Gallery:
+[![A wallpapered room lit by ceiling lights](https://github.com/user-attachments/assets/f44e095f-ec78-47b9-a779-ad6b522dc592)](GALLERY.md)
 
-Screenshots of the Sponza and Backrooms scenes at 2560x1440. All images are taken with the real-time path tracer unless stated otherwise.
-
-![Sponza's courtyard, with colored curtains and banners](https://github.com/user-attachments/assets/b11435e8-d023-41d4-b624-c309f987ffa1)
-
-|Diamond|Calabi-Yau Manifold|
-|-|-|
-|![A cut diamond with small rainbow glints](https://github.com/user-attachments/assets/96c329fb-5e10-4c48-9ed9-2ed935bd80d9)|![A folded surface of brushed metal](https://github.com/user-attachments/assets/f0a0a17b-1865-43be-ba5c-75f23699daba)|
-
-|Metal|Clear Coat|
-|-|-|
-|![A mirror sphere, a polished monkey head, and a rough metal cube](https://github.com/user-attachments/assets/5765aa20-1fb4-4ba3-8b6a-f443a6549d82)|![A dark red sphere, monkey head, and cube with a clear coat](https://github.com/user-attachments/assets/1663d3ae-627e-449a-8eea-7d52f44bc801)|
-
-|Glass|The Lobby|
-|-|-|
-|![A green-tinted glass cube and sphere under a label](https://github.com/user-attachments/assets/c417aa65-e2dc-4ca9-b496-1251b15c3902)|![A wallpapered room lit by ceiling lights](https://github.com/user-attachments/assets/f44e095f-ec78-47b9-a779-ad6b522dc592)|
-
-The same view in real time and from the reference path tracer:
-
-|Real-Time|Reference (1,024 samples per pixel)|
-|-|-|
-|![A gym with a wood floor and a wall mirror, in real time](https://github.com/user-attachments/assets/0201513b-75a2-41a5-8711-0cbe15a7f59f)|![The same gym from the reference path tracer](https://github.com/user-attachments/assets/acf1fdd4-5b92-4098-812f-f46a5adbee08)|
+More screenshots are in the [gallery](GALLERY.md).
 
 ## AI Disclosure:
 
