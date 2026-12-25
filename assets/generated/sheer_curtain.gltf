@@ -1,0 +1,705 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "VCPathTracer tools/scenes/make_test_scenes.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "room",
+   "mesh": 0
+  },
+  {
+   "name": "curtain",
+   "mesh": 1
+  },
+  {
+   "name": "light",
+   "mesh": 2
+  },
+  {
+   "name": "camera",
+   "camera": 0,
+   "translation": [
+    0.0,
+    1.4,
+    -2.2
+   ],
+   "rotation": [
+    -0.0009700741115169197,
+    0.9979477144896985,
+    0.06209989684634206,
+    0.015589128028172552
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "name": "room",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "indices": 11,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 12,
+      "NORMAL": 13,
+      "TEXCOORD_0": 14
+     },
+     "indices": 15,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 16,
+      "NORMAL": 17,
+      "TEXCOORD_0": 18
+     },
+     "indices": 19,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 20,
+      "NORMAL": 21,
+      "TEXCOORD_0": 22
+     },
+     "indices": 23,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "curtain",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 24,
+      "NORMAL": 25,
+      "TEXCOORD_0": 26
+     },
+     "indices": 27,
+     "material": 1
+    }
+   ]
+  },
+  {
+   "name": "light",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 28,
+      "NORMAL": 29,
+      "TEXCOORD_0": 30
+     },
+     "indices": 31,
+     "material": 2
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "patterned",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.0
+    }
+   }
+  },
+  {
+   "name": "sheer curtain",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.9,
+     0.55,
+     0.45,
+     0.5
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.0
+    }
+   },
+   "alphaMode": "BLEND",
+   "doubleSided": true
+  },
+  {
+   "name": "light",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "emissiveFactor": [
+    1.0,
+    0.95,
+    0.85
+   ],
+   "extensions": {
+    "KHR_materials_emissive_strength": {
+     "emissiveStrength": 2000.0
+    },
+    "KHR_materials_specular": {
+     "specularFactor": 0.0
+    }
+   }
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3",
+   "min": [
+    -3.0,
+    0.0,
+    -3.0
+   ],
+   "max": [
+    -3.0,
+    3.0,
+    3.0
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 6,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3",
+   "min": [
+    3.0,
+    0.0,
+    -3.0
+   ],
+   "max": [
+    3.0,
+    3.0,
+    3.0
+   ]
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5125,
+   "count": 6,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3",
+   "min": [
+    -3.0,
+    0.0,
+    -3.0
+   ],
+   "max": [
+    3.0,
+    0.0,
+    3.0
+   ]
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5125,
+   "count": 6,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 12,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3",
+   "min": [
+    -3.0,
+    3.0,
+    -3.0
+   ],
+   "max": [
+    3.0,
+    3.0,
+    3.0
+   ]
+  },
+  {
+   "bufferView": 13,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 14,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 15,
+   "componentType": 5125,
+   "count": 6,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 16,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3",
+   "min": [
+    -3.0,
+    0.0,
+    -3.0
+   ],
+   "max": [
+    3.0,
+    3.0,
+    -3.0
+   ]
+  },
+  {
+   "bufferView": 17,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 18,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 19,
+   "componentType": 5125,
+   "count": 6,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 20,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3",
+   "min": [
+    -3.0,
+    0.0,
+    3.0
+   ],
+   "max": [
+    3.0,
+    3.0,
+    3.0
+   ]
+  },
+  {
+   "bufferView": 21,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 22,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 23,
+   "componentType": 5125,
+   "count": 6,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 24,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3",
+   "min": [
+    -1.0,
+    0.3,
+    0.0
+   ],
+   "max": [
+    0.7,
+    2.6,
+    0.0
+   ]
+  },
+  {
+   "bufferView": 25,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 26,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 27,
+   "componentType": 5125,
+   "count": 6,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 28,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3",
+   "min": [
+    -0.8,
+    2.99,
+    -0.8
+   ],
+   "max": [
+    0.8,
+    2.99,
+    0.8
+   ]
+  },
+  {
+   "bufferView": 29,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 30,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 31,
+   "componentType": 5125,
+   "count": 6,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 48,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 96,
+   "byteLength": 32,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 128,
+   "byteLength": 24,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 152,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 200,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 248,
+   "byteLength": 32,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 280,
+   "byteLength": 24,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 304,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 352,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 400,
+   "byteLength": 32,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 432,
+   "byteLength": 24,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 456,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 504,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 552,
+   "byteLength": 32,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 584,
+   "byteLength": 24,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 608,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 656,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 704,
+   "byteLength": 32,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 736,
+   "byteLength": 24,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 760,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 808,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 856,
+   "byteLength": 32,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 888,
+   "byteLength": 24,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 912,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 960,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1008,
+   "byteLength": 32,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1040,
+   "byteLength": 24,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1064,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1112,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1160,
+   "byteLength": 32,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1192,
+   "byteLength": 24,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 1216,
+   "uri": "data:application/octet-stream;base64,AABAwAAAAAAAAEDAAABAwAAAQEAAAEDAAABAwAAAQEAAAEBAAABAwAAAAAAAAEBAAACAPwAAAIAAAACAAACAPwAAAIAAAACAAACAPwAAAIAAAACAAACAPwAAAIAAAACAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AACAPwAAAAAAAAAAAQAAAAIAAAAAAAAAAgAAAAMAAAAAAEBAAAAAAAAAQMAAAEBAAAAAAAAAQEAAAEBAAABAQAAAQEAAAEBAAABAQAAAQMAAAIC/AAAAgAAAAIAAAIC/AAAAgAAAAIAAAIC/AAAAgAAAAIAAAIC/AAAAgAAAAIAAAAAAAAAAAAAAAAAAAIA/AACAPwAAgD8AAIA/AAAAAAAAAAABAAAAAgAAAAAAAAACAAAAAwAAAAAAQMAAAAAAAABAwAAAQMAAAAAAAABAQAAAQEAAAAAAAABAQAAAQEAAAAAAAABAwAAAAIAAAIA/AAAAgAAAAIAAAIA/AAAAgAAAAIAAAIA/AAAAgAAAAIAAAIA/AAAAgAAAAAAAAAAAAAAAAAAAgD8AAIA/AACAPwAAgD8AAAAAAAAAAAEAAAACAAAAAAAAAAIAAAADAAAAAABAwAAAQEAAAEDAAABAQAAAQEAAAEDAAABAQAAAQEAAAEBAAABAwAAAQEAAAEBAAAAAgAAAgL8AAACAAAAAgAAAgL8AAACAAAAAgAAAgL8AAACAAAAAgAAAgL8AAACAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AACAPwAAAAAAAAAAAQAAAAIAAAAAAAAAAgAAAAMAAAAAAEDAAAAAAAAAQMAAAEBAAAAAAAAAQMAAAEBAAABAQAAAQMAAAEDAAABAQAAAQMAAAACAAAAAgAAAgD8AAACAAAAAgAAAgD8AAACAAAAAgAAAgD8AAACAAAAAgAAAgD8AAAAAAAAAAAAAAAAAAIA/AACAPwAAgD8AAIA/AAAAAAAAAAABAAAAAgAAAAAAAAACAAAAAwAAAAAAQMAAAAAAAABAQAAAQMAAAEBAAABAQAAAQEAAAEBAAABAQAAAQEAAAAAAAABAQAAAAIAAAACAAACAvwAAAIAAAACAAACAvwAAAIAAAACAAACAvwAAAIAAAACAAACAvwAAAAAAAAAAAAAAAAAAgD8AAIA/AACAPwAAgD8AAAAAAAAAAAEAAAACAAAAAAAAAAIAAAADAAAAAACAv5qZmT4AAAAAAACAv2ZmJkAAAAAAMzMzP2ZmJkAAAAAAMzMzP5qZmT4AAAAAAAAAgAAAAIAAAIC/AAAAgAAAAIAAAIC/AAAAgAAAAIAAAIC/AAAAgAAAAIAAAIC/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AACAPwAAAAAAAAAAAQAAAAIAAAAAAAAAAgAAAAMAAADNzEy/KVw/QM3MTL/NzEw/KVw/QM3MTL/NzEw/KVw/QM3MTD/NzEy/KVw/QM3MTD8AAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAAAAAAAAgD8AAAAAAACAPwAAgD8AAAAAAACAPwAAAAABAAAAAgAAAAAAAAACAAAAAwAAAA=="
+  }
+ ],
+ "images": [
+  {
+   "uri": "data:image/png;base64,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"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "cameras": [
+  {
+   "name": "sheer curtain camera",
+   "type": "perspective",
+   "perspective": {
+    "yfov": 1.0471975511965976,
+    "znear": 0.01
+   }
+  }
+ ],
+ "extensionsUsed": [
+  "KHR_materials_emissive_strength",
+  "KHR_materials_specular"
+ ]
+}

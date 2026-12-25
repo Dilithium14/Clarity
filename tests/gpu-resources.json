@@ -1,0 +1,9 @@
+{
+  "version": { "major": 1, "minor": 0 },
+  "local": [
+    {
+      "vram": [ { "id": "0", "slots": 14 } ],
+      "scene": [ { "id": "0", "slots": 2 } ]
+    }
+  ]
+}

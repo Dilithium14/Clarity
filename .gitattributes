@@ -1,0 +1,37 @@
+# Normalize line endings in the repo; scripts keep their native endings on checkout.
+* text=auto
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.sh  text eol=lf
+
+# Git LFS: reference images and thresholds for image tests.
+tests/baselines/** filter=lfs diff=lfs merge=lfs -text
+
+# Git LFS: source assets (Blender scenes, glTF, textures).
+assets/**/*.blend filter=lfs diff=lfs merge=lfs -text
+assets/**/*.glb   filter=lfs diff=lfs merge=lfs -text
+assets/**/*.bin   filter=lfs diff=lfs merge=lfs -text
+assets/**/*.png   filter=lfs diff=lfs merge=lfs -text
+assets/**/*.jpg   filter=lfs diff=lfs merge=lfs -text
+assets/**/*.webp  filter=lfs diff=lfs merge=lfs -text
+assets/**/*.exr   filter=lfs diff=lfs merge=lfs -text
+assets/**/*.hdr   filter=lfs diff=lfs merge=lfs -text
+assets/**/*.ktx2  filter=lfs diff=lfs merge=lfs -text
+
+# Git LFS: images the docs show (the README's screenshots).
+docs/images/** filter=lfs diff=lfs merge=lfs -text
+
+# Generated binary data (decision 0014): small enough for Git itself, never converted.
+data/**/*.bin binary
+
+# Git LFS: the Backrooms benchmark scene (source .blend, its glTF export, textures).
+assets/backrooms/**/*.blend filter=lfs diff=lfs merge=lfs -text
+assets/backrooms/**/*.glb filter=lfs diff=lfs merge=lfs -text
+assets/backrooms/**/*.bin filter=lfs diff=lfs merge=lfs -text
+assets/backrooms/**/*.png filter=lfs diff=lfs merge=lfs -text
+assets/backrooms/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+assets/backrooms/**/*.exr filter=lfs diff=lfs merge=lfs -text
+
+# Vendored fonts (third_party/plex-mono): binary, never converted.
+*.ttf binary

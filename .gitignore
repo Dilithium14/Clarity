@@ -1,0 +1,31 @@
+# Build output (all presets build under out/)
+/out/
+/build/
+
+# Visual Studio / VS Code
+/.vs/
+/.vscode/
+*.user
+CMakeUserPresets.json
+
+# vcpkg manifest installs when vcpkg runs outside CMake
+/vcpkg_installed/
+
+# GPU captures and local renders
+*.rdc
+*.ngfx-capture
+/captures/
+/renders/
+
+# Per-user tool settings
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Downloaded or hand-provided test assets that may not be redistributed (decision 0008). See assets/README.md.
+/assets/external/
+
+# Blender backups (keep only the .blend)
+*.blend1

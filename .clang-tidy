@@ -1,0 +1,69 @@
+---
+# modernize-use-nodiscard is off: it wants [[nodiscard]] on every const getter. Ignored errors are caught instead by
+# bugprone-unused-return-value, which checks std::expected (and so every Result) by default.
+# misc-misplaced-const is off: Vulkan handles are opaque pointer typedefs, and `const VkImage image` deliberately
+# means a handle that doesn't change. Nothing ever reads through a handle.
+# clang-analyzer-optin.core.EnumCastOutOfRange is off: it reports false positives inside MSVC's <filesystem>
+# (xfilesystem_abi.h), whose __std_fs_stats_flags is a bitmask enum, on every std::filesystem::last_write_time or
+# file_size call. The diagnostic lands in the system header, where NOLINT can't reach. Shader hot reload needs
+# last_write_time. Opt-in checks are off by default in clang-tidy for this kind of noise.
+# clang-analyzer-optin.portability.UnixAPI is off: it flags a malloc of 0 bytes inside stb_image_write.h, whose
+# implementation the app compiles (src/app/ImageWrite.cpp). That's implementation-defined but harmless, and the
+# diagnostic lands in the vendor header, where NOLINT can't reach. Opt-in, like EnumCastOutOfRange above.
+# The math type aliases (float3, uint2, float4x4, ...) are named like Slang's on purpose, so shared host/shader
+# structs read the same on both sides (decision 0005); TypeAliasIgnoredRegexp exempts exactly those names.
+Checks: >
+  -*,
+  bugprone-*,
+  -bugprone-easily-swappable-parameters,
+  clang-analyzer-*,
+  -clang-analyzer-optin.core.EnumCastOutOfRange,
+  -clang-analyzer-optin.portability.UnixAPI,
+  concurrency-*,
+  cppcoreguidelines-pro-type-member-init,
+  cppcoreguidelines-special-member-functions,
+  misc-*,
+  -misc-const-correctness,
+  -misc-include-cleaner,
+  -misc-misplaced-const,
+  -misc-no-recursion,
+  -misc-non-private-member-variables-in-classes,
+  modernize-*,
+  -modernize-use-nodiscard,
+  -modernize-use-trailing-return-type,
+  performance-*,
+  readability-container-size-empty,
+  readability-identifier-naming,
+  readability-make-member-function-const,
+  readability-redundant-*
+WarningsAsErrors: '*'
+HeaderFilterRegex: '.*[/\\](src|tests|tools)[/\\].*'
+FormatStyle: file
+CheckOptions:
+  - { key: readability-identifier-naming.NamespaceCase,             value: lower_case }
+  - { key: readability-identifier-naming.ClassCase,                 value: CamelCase }
+  - { key: readability-identifier-naming.StructCase,                value: CamelCase }
+  - { key: readability-identifier-naming.EnumCase,                  value: CamelCase }
+  - { key: readability-identifier-naming.EnumConstantCase,          value: CamelCase }
+  - { key: readability-identifier-naming.TypeAliasCase,             value: CamelCase }
+  - { key: readability-identifier-naming.TypeAliasIgnoredRegexp,    value: '^(float|int|uint)[234](x[34])?$' }
+  - { key: readability-identifier-naming.TypedefCase,               value: CamelCase }
+  - { key: readability-identifier-naming.ConceptCase,               value: CamelCase }
+  - { key: readability-identifier-naming.TemplateParameterCase,     value: CamelCase }
+  - { key: readability-identifier-naming.FunctionCase,              value: camelBack }
+  - { key: readability-identifier-naming.MethodCase,                value: camelBack }
+  - { key: readability-identifier-naming.VariableCase,              value: camelBack }
+  - { key: readability-identifier-naming.ParameterCase,             value: camelBack }
+  - { key: readability-identifier-naming.PublicMemberCase,          value: camelBack }
+  - { key: readability-identifier-naming.PrivateMemberCase,         value: camelBack }
+  - { key: readability-identifier-naming.PrivateMemberPrefix,       value: m_ }
+  - { key: readability-identifier-naming.ProtectedMemberCase,       value: camelBack }
+  - { key: readability-identifier-naming.ProtectedMemberPrefix,     value: m_ }
+  - { key: readability-identifier-naming.ConstexprVariableCase,     value: CamelCase }
+  - { key: readability-identifier-naming.ConstexprVariablePrefix,   value: k }
+  - { key: readability-identifier-naming.GlobalConstantCase,        value: CamelCase }
+  - { key: readability-identifier-naming.GlobalConstantPrefix,      value: k }
+  - { key: readability-identifier-naming.StaticConstantCase,        value: CamelCase }
+  - { key: readability-identifier-naming.StaticConstantPrefix,      value: k }
+  - { key: readability-identifier-naming.MacroDefinitionCase,       value: UPPER_CASE }
+...

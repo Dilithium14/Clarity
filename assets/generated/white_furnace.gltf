@@ -1,0 +1,2993 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "VCPathTracer tools/scenes/make_test_scenes.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "white metal, roughness 0.0",
+   "mesh": 0,
+   "translation": [
+    0.0,
+    5.0,
+    0.0
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.1",
+   "mesh": 1,
+   "translation": [
+    1.0,
+    5.0,
+    0.0
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.2",
+   "mesh": 2,
+   "translation": [
+    2.0,
+    5.0,
+    0.0
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.3",
+   "mesh": 3,
+   "translation": [
+    3.0,
+    5.0,
+    0.0
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.4",
+   "mesh": 4,
+   "translation": [
+    4.0,
+    5.0,
+    0.0
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.5",
+   "mesh": 5,
+   "translation": [
+    5.0,
+    5.0,
+    0.0
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.6",
+   "mesh": 6,
+   "translation": [
+    6.0,
+    5.0,
+    0.0
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.7",
+   "mesh": 7,
+   "translation": [
+    7.0,
+    5.0,
+    0.0
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.8",
+   "mesh": 8,
+   "translation": [
+    8.0,
+    5.0,
+    0.0
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.9",
+   "mesh": 9,
+   "translation": [
+    9.0,
+    5.0,
+    0.0
+   ]
+  },
+  {
+   "name": "white metal, roughness 1.0",
+   "mesh": 10,
+   "translation": [
+    10.0,
+    5.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.0",
+   "mesh": 11,
+   "translation": [
+    0.0,
+    4.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.1",
+   "mesh": 12,
+   "translation": [
+    1.0,
+    4.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.2",
+   "mesh": 13,
+   "translation": [
+    2.0,
+    4.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.3",
+   "mesh": 14,
+   "translation": [
+    3.0,
+    4.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.4",
+   "mesh": 15,
+   "translation": [
+    4.0,
+    4.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.5",
+   "mesh": 16,
+   "translation": [
+    5.0,
+    4.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.6",
+   "mesh": 17,
+   "translation": [
+    6.0,
+    4.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.7",
+   "mesh": 18,
+   "translation": [
+    7.0,
+    4.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.8",
+   "mesh": 19,
+   "translation": [
+    8.0,
+    4.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.9",
+   "mesh": 20,
+   "translation": [
+    9.0,
+    4.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 1.0",
+   "mesh": 21,
+   "translation": [
+    10.0,
+    4.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.0",
+   "mesh": 22,
+   "translation": [
+    0.0,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.1",
+   "mesh": 23,
+   "translation": [
+    1.0,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.2",
+   "mesh": 24,
+   "translation": [
+    2.0,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.3",
+   "mesh": 25,
+   "translation": [
+    3.0,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.4",
+   "mesh": 26,
+   "translation": [
+    4.0,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.5",
+   "mesh": 27,
+   "translation": [
+    5.0,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.6",
+   "mesh": 28,
+   "translation": [
+    6.0,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.7",
+   "mesh": 29,
+   "translation": [
+    7.0,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.8",
+   "mesh": 30,
+   "translation": [
+    8.0,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.9",
+   "mesh": 31,
+   "translation": [
+    9.0,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 1.0",
+   "mesh": 32,
+   "translation": [
+    10.0,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.0",
+   "mesh": 33,
+   "translation": [
+    0.0,
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.1",
+   "mesh": 34,
+   "translation": [
+    1.0,
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.2",
+   "mesh": 35,
+   "translation": [
+    2.0,
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.3",
+   "mesh": 36,
+   "translation": [
+    3.0,
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.4",
+   "mesh": 37,
+   "translation": [
+    4.0,
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.5",
+   "mesh": 38,
+   "translation": [
+    5.0,
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.6",
+   "mesh": 39,
+   "translation": [
+    6.0,
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.7",
+   "mesh": 40,
+   "translation": [
+    7.0,
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.8",
+   "mesh": 41,
+   "translation": [
+    8.0,
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.9",
+   "mesh": 42,
+   "translation": [
+    9.0,
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 1.0",
+   "mesh": 43,
+   "translation": [
+    10.0,
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.0",
+   "mesh": 44,
+   "translation": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.1",
+   "mesh": 45,
+   "translation": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.2",
+   "mesh": 46,
+   "translation": [
+    2.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.3",
+   "mesh": 47,
+   "translation": [
+    3.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.4",
+   "mesh": 48,
+   "translation": [
+    4.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.5",
+   "mesh": 49,
+   "translation": [
+    5.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.6",
+   "mesh": 50,
+   "translation": [
+    6.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.7",
+   "mesh": 51,
+   "translation": [
+    7.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.8",
+   "mesh": 52,
+   "translation": [
+    8.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.9",
+   "mesh": 53,
+   "translation": [
+    9.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "water over white, roughness 1.0",
+   "mesh": 54,
+   "translation": [
+    10.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.0",
+   "mesh": 55,
+   "translation": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.1",
+   "mesh": 56,
+   "translation": [
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.2",
+   "mesh": 57,
+   "translation": [
+    2.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.3",
+   "mesh": 58,
+   "translation": [
+    3.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.4",
+   "mesh": 59,
+   "translation": [
+    4.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.5",
+   "mesh": 60,
+   "translation": [
+    5.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.6",
+   "mesh": 61,
+   "translation": [
+    6.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.7",
+   "mesh": 62,
+   "translation": [
+    7.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.8",
+   "mesh": 63,
+   "translation": [
+    8.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.9",
+   "mesh": 64,
+   "translation": [
+    9.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 1.0",
+   "mesh": 65,
+   "translation": [
+    10.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "camera",
+   "camera": 0,
+   "translation": [
+    5.0,
+    2.5,
+    20.0
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "name": "white metal, roughness 0.0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 1
+    }
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.2",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 2
+    }
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.3",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 3
+    }
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.4",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 4
+    }
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.5",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 5
+    }
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.6",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 6
+    }
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.7",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 7
+    }
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.8",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 8
+    }
+   ]
+  },
+  {
+   "name": "white metal, roughness 0.9",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 9
+    }
+   ]
+  },
+  {
+   "name": "white metal, roughness 1.0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 10
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 11
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 12
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.2",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 13
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.3",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 14
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.4",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 15
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.5",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 16
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.6",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 17
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.7",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 18
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.8",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 19
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.9",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 20
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0 over white, roughness 1.0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 21
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 22
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 23
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.2",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 24
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.3",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 25
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.4",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 26
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.5",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 27
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.6",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 28
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.7",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 29
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.8",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 30
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.9",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 31
+    }
+   ]
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 1.0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 32
+    }
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 33
+    }
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 34
+    }
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.2",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 35
+    }
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.3",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 36
+    }
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.4",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 37
+    }
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.5",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 38
+    }
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.6",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 39
+    }
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.7",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 40
+    }
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.8",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 41
+    }
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.9",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 42
+    }
+   ]
+  },
+  {
+   "name": "dielectric 1 over white, roughness 1.0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 43
+    }
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 44
+    }
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 45
+    }
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.2",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 46
+    }
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.3",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 47
+    }
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.4",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 48
+    }
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.5",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 49
+    }
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.6",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 50
+    }
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.7",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 51
+    }
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.8",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 52
+    }
+   ]
+  },
+  {
+   "name": "water over white, roughness 0.9",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 53
+    }
+   ]
+  },
+  {
+   "name": "water over white, roughness 1.0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 54
+    }
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 55
+    }
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 56
+    }
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.2",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 57
+    }
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.3",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 58
+    }
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.4",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 59
+    }
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.5",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 60
+    }
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.6",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 61
+    }
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.7",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 62
+    }
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.8",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 63
+    }
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 0.9",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 64
+    }
+   ]
+  },
+  {
+   "name": "diamond over white, roughness 1.0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 65
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "white metal, roughness 0.0",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 0.0
+   }
+  },
+  {
+   "name": "white metal, roughness 0.1",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 0.1
+   }
+  },
+  {
+   "name": "white metal, roughness 0.2",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 0.2
+   }
+  },
+  {
+   "name": "white metal, roughness 0.3",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 0.3
+   }
+  },
+  {
+   "name": "white metal, roughness 0.4",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 0.4
+   }
+  },
+  {
+   "name": "white metal, roughness 0.5",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 0.5
+   }
+  },
+  {
+   "name": "white metal, roughness 0.6",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 0.6
+   }
+  },
+  {
+   "name": "white metal, roughness 0.7",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 0.7
+   }
+  },
+  {
+   "name": "white metal, roughness 0.8",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 0.8
+   }
+  },
+  {
+   "name": "white metal, roughness 0.9",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "white metal, roughness 1.0",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 1.0
+   }
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.0",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.0
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.1",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.1
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.2",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.2
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.3",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.3
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.4",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.4
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.5",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.5
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.6",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.6
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.7",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.7
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.8",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.8
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0 over white, roughness 0.9",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0 over white, roughness 1.0",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.0",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.0
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.5
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.1",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.1
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.5
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.2",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.2
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.5
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.3",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.3
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.5
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.4",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.4
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.5
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.5",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.5
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.5
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.6",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.6
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.5
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.7",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.7
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.5
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.8",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.8
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.5
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 0.9",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.5
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 0.5 over white, roughness 1.0",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.5
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.0",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.0
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.1",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.1
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.2",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.2
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.3",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.3
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.4",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.4
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.5",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.5
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.6",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.6
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.7",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.7
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.8",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.8
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 1 over white, roughness 0.9",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "dielectric 1 over white, roughness 1.0",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    }
+   }
+  },
+  {
+   "name": "water over white, roughness 0.0",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.0
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.33
+    }
+   }
+  },
+  {
+   "name": "water over white, roughness 0.1",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.1
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.33
+    }
+   }
+  },
+  {
+   "name": "water over white, roughness 0.2",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.2
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.33
+    }
+   }
+  },
+  {
+   "name": "water over white, roughness 0.3",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.3
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.33
+    }
+   }
+  },
+  {
+   "name": "water over white, roughness 0.4",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.4
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.33
+    }
+   }
+  },
+  {
+   "name": "water over white, roughness 0.5",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.5
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.33
+    }
+   }
+  },
+  {
+   "name": "water over white, roughness 0.6",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.6
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.33
+    }
+   }
+  },
+  {
+   "name": "water over white, roughness 0.7",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.7
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.33
+    }
+   }
+  },
+  {
+   "name": "water over white, roughness 0.8",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.8
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.33
+    }
+   }
+  },
+  {
+   "name": "water over white, roughness 0.9",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.33
+    }
+   }
+  },
+  {
+   "name": "water over white, roughness 1.0",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.33
+    }
+   }
+  },
+  {
+   "name": "diamond over white, roughness 0.0",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.0
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 2.42
+    }
+   }
+  },
+  {
+   "name": "diamond over white, roughness 0.1",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.1
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 2.42
+    }
+   }
+  },
+  {
+   "name": "diamond over white, roughness 0.2",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.2
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 2.42
+    }
+   }
+  },
+  {
+   "name": "diamond over white, roughness 0.3",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.3
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 2.42
+    }
+   }
+  },
+  {
+   "name": "diamond over white, roughness 0.4",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.4
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 2.42
+    }
+   }
+  },
+  {
+   "name": "diamond over white, roughness 0.5",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.5
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 2.42
+    }
+   }
+  },
+  {
+   "name": "diamond over white, roughness 0.6",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.6
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 2.42
+    }
+   }
+  },
+  {
+   "name": "diamond over white, roughness 0.7",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.7
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 2.42
+    }
+   }
+  },
+  {
+   "name": "diamond over white, roughness 0.8",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.8
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 2.42
+    }
+   }
+  },
+  {
+   "name": "diamond over white, roughness 0.9",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 2.42
+    }
+   }
+  },
+  {
+   "name": "diamond over white, roughness 1.0",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 2.42
+    }
+   }
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 960,
+   "type": "VEC3",
+   "min": [
+    -0.4,
+    -0.4,
+    -0.4
+   ],
+   "max": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 960,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 960,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 960,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 11520,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 11520,
+   "byteLength": 11520,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 23040,
+   "byteLength": 7680,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 30720,
+   "byteLength": 3840,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 34560,
+   "uri": "data:application/octet-stream;base64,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yq+lPs3MTL6QJf29mjauPudWV74AAAAAFBaOPnTHj77ilIO9yq+lPs3MTL6QJf09FBaOPnTHj77ilIM9mjauPudWV74AAAAAFBaOPnTHj77ilIO9mjauPudWV74AAAAAFBaOPnTHj77ilIM9mjauPgAAAADnVle+RgHFPgAAAAAl3N+9rKywPknn1L2DuDG+zczMPgAAAAAAAAAAwMbCPudW171NFoW9RgHFPgAAAAAl3N+9yq+lPs3MTL6QJf29rKywPknn1L2DuDG+wMbCPudW171NFoW9RgHFPgAAAAAl3N+9wMbCPudW171NFoW9rKywPknn1L2DuDG+mjauPgAAAADnVlc+rKywPknn1L2DuDE+RgHFPgAAAAAl3N89yq+lPs3MTL6QJf09wMbCPudW171NFoU9rKywPknn1L2DuDE+zczMPgAAAAAAAAAARgHFPgAAAAAl3N89wMbCPudW171NFoU9rKywPknn1L2DuDE+wMbCPudW171NFoU9RgHFPgAAAAAl3N89yq+lPs3MTL6QJf29wMbCPudW171NFoW9mjauPudWV74AAAAAzczMPgAAAAAAAAAAwMbCPudW171NFoU9wMbCPudW171NFoW9yq+lPs3MTL6QJf09mjauPudWV74AAAAAwMbCPudW171NFoU9wMbCPudW171NFoW9wMbCPudW171NFoU9mjauPudWV74AAAAAAAAAAOdWV76aNq4+SefUPYO4Mb6srLA+AAAAACXc371GAcU+zcxMPpAl/b3Kr6U+51bXPU0Whb3AxsI+SefUPYO4Mb6srLA+AAAAAAAAAADNzMw+AAAAACXc371GAcU+51bXPU0Whb3AxsI+SefUPYO4Mb6srLA+51bXPU0Whb3AxsI+AAAAACXc371GAcU+mjauPgAAAADnVlc+dMePPuKUgz0UFo4+dMePPuKUg70UFo4+zcxMPpAl/T3Kr6U+51ZXPgAAAACaNq4+dMePPuKUgz0UFo4+zcxMPpAl/b3Kr6U+dMePPuKUg70UFo4+51ZXPgAAAACaNq4+dMePPuKUgz0UFo4+51ZXPgAAAACaNq4+dMePPuKUg70UFo4+AAAAAOdWVz6aNq4+AAAAACXc3z1GAcU+SefUPYO4MT6srLA+AAAAAAAAAADNzMw+51bXPU0WhT3AxsI+AAAAACXc3z1GAcU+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AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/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hQIAAIYCAACHAgAAiAIAAIkCAACKAgAAiwIAAIwCAACNAgAAjgIAAI8CAACQAgAAkQIAAJICAACTAgAAlAIAAJUCAACWAgAAlwIAAJgCAACZAgAAmgIAAJsCAACcAgAAnQIAAJ4CAACfAgAAoAIAAKECAACiAgAAowIAAKQCAAClAgAApgIAAKcCAACoAgAAqQIAAKoCAACrAgAArAIAAK0CAACuAgAArwIAALACAACxAgAAsgIAALMCAAC0AgAAtQIAALYCAAC3AgAAuAIAALkCAAC6AgAAuwIAALwCAAC9AgAAvgIAAL8CAADAAgAAwQIAAMICAADDAgAAxAIAAMUCAADGAgAAxwIAAMgCAADJAgAAygIAAMsCAADMAgAAzQIAAM4CAADPAgAA0AIAANECAADSAgAA0wIAANQCAADVAgAA1gIAANcCAADYAgAA2QIAANoCAADbAgAA3AIAAN0CAADeAgAA3wIAAOACAADhAgAA4gIAAOMCAADkAgAA5QIAAOYCAADnAgAA6AIAAOkCAADqAgAA6wIAAOwCAADtAgAA7gIAAO8CAADwAgAA8QIAAPICAADzAgAA9AIAAPUCAAD2AgAA9wIAAPgCAAD5AgAA+gIAAPsCAAD8AgAA/QIAAP4CAAD/AgAAAAMAAAEDAAACAwAAAwMAAAQDAAAFAwAABgMAAAcDAAAIAwAACQMAAAoDAAALAwAADAMAAA0DAAAOAwAADwMAABADAAARAwAAEgMAABMDAAAUAwAAFQMAABYDAAAXAwAAGAMAABkDAAAaAwAAGwMAABwDAAAdAwAAHgMAAB8DAAAgAwAAIQMAACIDAAAjAwAAJAMAACUDAAAmAwAAJwMAACgDAAApAwAAKgMAACsDAAAsAwAALQMAAC4DAAAvAwAAMAMAADEDAAAyAwAAMwMAADQDAAA1AwAANgMAADcDAAA4AwAAOQMAADoDAAA7AwAAPAMAAD0DAAA+AwAAPwMAAEADAABBAwAAQgMAAEMDAABEAwAARQMAAEYDAABHAwAASAMAAEkDAABKAwAASwMAAEwDAABNAwAATgMAAE8DAABQAwAAUQMAAFIDAABTAwAAVAMAAFUDAABWAwAAVwMAAFgDAABZAwAAWgMAAFsDAABcAwAAXQMAAF4DAABfAwAAYAMAAGEDAABiAwAAYwMAAGQDAABlAwAAZgMAAGcDAABoAwAAaQMAAGoDAABrAwAAbAMAAG0DAABuAwAAbwMAAHADAABxAwAAcgMAAHMDAAB0AwAAdQMAAHYDAAB3AwAAeAMAAHkDAAB6AwAAewMAAHwDAAB9AwAAfgMAAH8DAACAAwAAgQMAAIIDAACDAwAAhAMAAIUDAACGAwAAhwMAAIgDAACJAwAAigMAAIsDAACMAwAAjQMAAI4DAACPAwAAkAMAAJEDAACSAwAAkwMAAJQDAACVAwAAlgMAAJcDAACYAwAAmQMAAJoDAACbAwAAnAMAAJ0DAACeAwAAnwMAAKADAAChAwAAogMAAKMDAACkAwAApQMAAKYDAACnAwAAqAMAAKkDAACqAwAAqwMAAKwDAACtAwAArgMAAK8DAACwAwAAsQMAALIDAACzAwAAtAMAALUDAAC2AwAAtwMAALgDAAC5AwAAugMAALsDAAC8AwAAvQMAAL4DAAC/AwAA"
+  }
+ ],
+ "cameras": [
+  {
+   "name": "white furnace camera",
+   "type": "perspective",
+   "perspective": {
+    "yfov": 0.2977798952189945,
+    "znear": 0.01
+   }
+  }
+ ],
+ "extensionsUsed": [
+  "KHR_materials_ior",
+  "KHR_materials_specular"
+ ]
+}

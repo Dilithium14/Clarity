@@ -1,0 +1,33 @@
+add_library(vcpt_rhi STATIC
+    AccelerationStructures.cpp
+    BindlessSet.cpp
+    CommandList.cpp
+    DebugUtils.cpp
+    DeletionQueue.cpp
+    Device.cpp
+    DeviceRequirements.cpp
+    Formats.cpp
+    FrameScheduler.cpp
+    GpuTimer.cpp
+    Instance.cpp
+    LayoutCheck.cpp
+    PipelineLibrary.cpp
+    ResourceManager.cpp
+    ShaderCompiler.cpp
+    Surface.cpp
+    Swapchain.cpp
+    TransientAllocator.cpp
+    UiPass.cpp
+    Vma.cpp
+    Vulkan.cpp)
+vcpt_configure_target(vcpt_rhi)
+target_link_libraries(vcpt_rhi
+    PUBLIC
+        vcpt_core
+        volk::volk
+        Vulkan::Headers
+        GPUOpen::VulkanMemoryAllocator
+    PRIVATE
+        slang::slang
+        vcpt_imgui_impl_vulkan
+        Tracy::TracyClient)

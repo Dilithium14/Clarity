@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "vcpathtracer",
+  "version": "1.0.0",
+  "description": "Interior path tracing renderer: Vulkan 1.4 with ray queries, C++23, Slang",
+  "builtin-baseline": "4a1c77189c64dae7afd478333a64d1e604d5dc91",
+  "dependencies": [
+    "volk",
+    "vulkan-headers",
+    "vulkan-memory-allocator",
+    "shader-slang",
+    {
+      "name": "sdl3",
+      "features": [ "vulkan" ]
+    },
+    {
+      "name": "imgui",
+      "features": [ "docking-experimental", "sdl3-binding" ]
+    },
+    {
+      "name": "tracy",
+      "default-features": false,
+      "features": [ "on-demand" ]
+    },
+    "fastgltf",
+    "simdjson",
+    "meshoptimizer",
+    "mikktspace",
+    "ktx",
+    "tinyexr",
+    "doctest",
+    {
+      "name": "directxtex",
+      "default-features": false
+    },
+    "stb",
+    "xxhash",
+    "zstd"
+  ]
+}

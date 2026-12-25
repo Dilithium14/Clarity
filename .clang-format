@@ -1,0 +1,33 @@
+---
+Language: Cpp
+BasedOnStyle: LLVM
+Standard: Latest
+IndentWidth: 4
+ColumnLimit: 120
+AccessModifierOffset: -4
+PointerAlignment: Left
+ReferenceAlignment: Pointer
+BreakBeforeBraces: Attach
+NamespaceIndentation: None
+FixNamespaceComments: true
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortLambdasOnASingleLine: Inline
+AlwaysBreakTemplateDeclarations: Yes
+BreakConstructorInitializers: BeforeComma
+PackConstructorInitializers: CurrentLine
+InsertNewlineAtEOF: true
+SortIncludes: CaseSensitive
+IncludeBlocks: Regroup
+IncludeCategories:
+  # Project headers.
+  - Regex: '^"'
+    Priority: 1
+  # Third-party libraries.
+  - Regex: '^<(volk|vulkan/|vk_mem_alloc|SDL3/|imgui|tracy/|slang|fastgltf/|meshoptimizer|mikktspace|ktx|tinyexr|doctest/|FLIP)'
+    Priority: 2
+  # Standard library.
+  - Regex: '^<'
+    Priority: 3
+...
