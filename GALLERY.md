@@ -4,6 +4,8 @@ Screenshots of the Sponza and Backrooms scenes at 2560x1440. All images are take
 
 ![Sponza's courtyard, with colored curtains and banners](https://github.com/user-attachments/assets/b11435e8-d023-41d4-b624-c309f987ffa1)
 
+Sponza © Crytek. Original model by Marko Dabrovic, enhanced by Frank Meinl, with PBR textures by Alexandre Pestana.
+
 <table>
   <tr>
     <th width="50%">Diamond</th>
